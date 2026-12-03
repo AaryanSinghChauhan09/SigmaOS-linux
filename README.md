@@ -1,6 +1,6 @@
 # SigmaOS-linux
 
-SigmaOS linux component (Arch Linux inspired)
+SigmaOS linux component (SigmaOS inspired)
 
 - **Category:** Linux
 - **Engine:** distribution

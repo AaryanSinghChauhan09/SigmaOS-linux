@@ -3,7 +3,7 @@ name = "SigmaOS-linux"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS linux component (Arch Linux inspired)"
+description = "SigmaOS linux component (SigmaOS inspired)"
 upstream = ["https://github.com/archlinux/linux"]
 
 [contract]

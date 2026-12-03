@@ -1,6 +1,6 @@
 //! SigmaOS linux component.
 //!
-//! Rust implementation of `archlinux/linux`: the Arch Linux kernel
+//! Rust implementation of `archlinux/linux`: the SigmaOS kernel
 //! packaging tree — kernel Makefile version handling, `.config` fragment
 //! merging, and kernel package metadata.
 //!
