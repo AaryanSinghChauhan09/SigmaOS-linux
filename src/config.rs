@@ -30,7 +30,8 @@ pub fn parse_fragment(text: &str) -> ConfigFragment {
         }
         if let Some(eq) = line.find('=') {
             let (k, v) = line.split_at(eq);
-            frag.sets.push((k.trim().to_string(), v[1..].trim().to_string()));
+            frag.sets
+                .push((k.trim().to_string(), v[1..].trim().to_string()));
         }
     }
     frag
@@ -62,7 +63,11 @@ pub fn apply_fragments(base: &str, fragments: &[ConfigFragment]) -> String {
             .strip_prefix("# ")
             .and_then(|l| l.strip_suffix(" is not set"))
             .map(|s| s.trim().to_string());
-        let effective_key = if key.starts_with("CONFIG_") { Some(key.clone()) } else { unset_key };
+        let effective_key = if key.starts_with("CONFIG_") {
+            Some(key.clone())
+        } else {
+            unset_key
+        };
         if let Some(k) = effective_key {
             if sets.contains_key(&k) {
                 out.push_str(&format!("{}={}\n", k, sets[&k]));

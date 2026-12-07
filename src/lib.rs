@@ -16,6 +16,6 @@ pub mod config;
 pub mod error;
 pub mod version;
 
-pub use config::{ConfigFragment, apply_fragments, parse_fragment};
+pub use config::{apply_fragments, parse_fragment, ConfigFragment};
 pub use error::KernelError;
-pub use version::{KernelVersion, kernel_version_from_makefile, pkgrel_bump};
+pub use version::{kernel_version_from_makefile, pkgrel_bump, KernelVersion};
