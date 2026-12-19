@@ -1,6 +1,6 @@
 ---
 name: sigmaos-linux-maintenance
-description: Maintain SigmaOS-linux (system): SigmaOS linux component (SigmaOS inspired)
+description: "Maintain SigmaOS-linux (system): SigmaOS linux component (SigmaOS inspired)"
 ---
 
 # SigmaOS-linux Maintenance & Parity Skill
