@@ -1,6 +1,6 @@
 # SigmaOS-linux
 
-SigmaOS linux component (SigmaOS inspired)
+Error types for the linux component.
 
 ## Overview
 
