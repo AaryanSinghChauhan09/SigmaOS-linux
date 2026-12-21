@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS linux component (SigmaOS inspired)
+- **Description:** Rust implementation of `archlinux/linux`: the SigmaOS kernel
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-linux` · Version `0.1.0` · Kind `distribution` · Category `Linux`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
