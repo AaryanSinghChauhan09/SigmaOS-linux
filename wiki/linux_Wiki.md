@@ -4,7 +4,7 @@ SigmaOS linux component (SigmaOS inspired)
 
 ## Component contract
 
-- **Provides:** kernel-version, config-fragments, pkgrel-model
+- **Provides:** `kernel-version`, `config-fragments`, `pkgrel-model`
 - **Maturity:** Implemented
 - **Language:** rust
 
