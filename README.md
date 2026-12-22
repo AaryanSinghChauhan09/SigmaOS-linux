@@ -1,6 +1,6 @@
 # SigmaOS-linux
 
-- **Description:** Error types for the linux component
+- **Description:** Rust implementation of `archlinux/linux`: the SigmaOS kernel
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 5 source file(s), ~334 non-empty LOC
 - **Tests:** `tests/` present
